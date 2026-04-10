@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ddeeff"/>
+      <stop offset="100%" stop-color="#f4efe5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g1)"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#5a6778" font-size="44" font-family="Segoe UI, sans-serif">
+    `M� 01 - a/
+  </text>
+</svg>

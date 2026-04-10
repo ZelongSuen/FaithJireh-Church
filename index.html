@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>UrbenRecycle</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brandText">
+            <div class="brandName">UrbenRecycle</div>
+            <div class="brandTag">Circular furniture, beautifully delivered.</div>
+          </div>
+        </div>
+        <div class="topbarRight">
+          <button id="cartButton" class="btn btnGhost" type="button" aria-label="Open cart">
+            Cart
+            <span id="cartCount" class="pillCount" aria-label="Cart item count">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="view" class="view" aria-live="polite"></main>
+
+      <nav class="bottomBar" aria-label="Primary">
+        <a class="bottomItem" href="#/peer" data-route="/peer" aria-label="Peer catalog">
+          <span class="bottomIcon" aria-hidden="true">P</span>
+          <span class="bottomLabel">Peer</span>
+        </a>
+        <a class="bottomItem" href="#/official" data-route="/official" aria-label="Official catalog">
+          <span class="bottomIcon" aria-hidden="true">O</span>
+          <span class="bottomLabel">Official</span>
+        </a>
+        <a class="bottomItem" href="#/scenes" data-route="/scenes" aria-label="Scenes">
+          <span class="bottomIcon" aria-hidden="true">S</span>
+          <span class="bottomLabel">Scenes</span>
+        </a>
+        <a class="bottomItem" href="#/routes" data-route="/routes" aria-label="Routes">
+          <span class="bottomIcon" aria-hidden="true">R</span>
+          <span class="bottomLabel">Routes</span>
+        </a>
+        <a class="bottomItem" href="#/business" data-route="/business" aria-label="Business">
+          <span class="bottomIcon" aria-hidden="true">B</span>
+          <span class="bottomLabel">Business</span>
+        </a>
+        <a class="bottomItem" href="#/ledger" data-route="/ledger" aria-label="Ledger">
+          <span class="bottomIcon" aria-hidden="true">L</span>
+          <span class="bottomLabel">Ledger</span>
+        </a>
+      </nav>
+    </div>
+
+    <div id="sheetBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+    <aside id="sheet" class="sheet hidden" aria-label="Cart panel" aria-modal="true" role="dialog">
+      <div class="sheetHeader">
+        <div class="sheetTitle">Cart</div>
+        <button id="sheetClose" class="btn btnGhost" type="button">Close</button>
+      </div>
+      <div id="sheetBody" class="sheetBody"></div>
+      <div class="sheetFooter">
+        <div class="sheetTotal">
+          <div class="muted">Estimated total</div>
+          <div id="cartTotal" class="price">$0.00</div>
+        </div>
+        <button id="clearCart" class="btn btnDanger" type="button">Clear</button>
+      </div>
+    </aside>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
